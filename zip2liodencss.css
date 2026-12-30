@@ -1,0 +1,628 @@
+/* FONTS - Import from Google Fonts */
+ 
+@import url('https://fonts.googleapis.com/css2?family=Metamorphous&display=swap');
+ 
+body {font-family: "Metamorphous", serif;}
+ 
+.topbar {font-family: "Metamorphous", serif;}
+ 
+.navbar {font-family: "Metamorphous", serif;}
+
+/* BACKGROUNDS 
+The first one is for PC, the second is for mobile. You can also use an image in the second one
+via replacing #HEX with url('IMG LINK') center center fixed;
+BUT I recommend repeating patterns rather than full images. */
+ 
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://i.ibb.co/GQ5xNvYz/Untitled-design.png') center center fixed;
+background-size: 100%;
+color: #HEX; } }
+
+@media screen and (max-width: 600px){
+body {
+background: url('https://i.ibb.co/H8gzqD3/pexels-pixabay-235985.jpg') center center fixed;
+background-size: cover;
+color: #HEX; } }
+
+/* SCROLL BOXES */
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #6A3F29;}
+::-webkit-scrollbar-thumb {
+background: #542F1C; } 
+/* first number is thumb, second is track, firefox only */
+:root {
+scrollbar-color: #3E3D1E #A28E6B !important;
+scrollbar-width: auto;}
+ 
+/* HEADERS -
+H1 is the big header that says 'X's Den'
+H2 is not used anywhere in the default look unless you want to use it.
+H3 is used in the side bar (above the energy panel, achievement panel, etc. */
+ 
+h1 {
+color: #7B1f1D !important;
+font-size: 64px;
+text-align: center !important;}
+
+h2 {
+color: #03345D !important;
+font-size: 24px;}
+
+h3 {
+color: #7B1f1D !important;
+font-size: 18px;}
+ 
+/* LINKS
+Color of links. This will affect all links on your page.
+Plan accordingly. */
+ 
+a:link,
+a:visited {
+color: #886D39 !important;
+background: none !important; }
+   
+a:hover {
+color: #5A617D !important; }
+ 
+/* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
+You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
+   
+.container.main {
+background: rgba(225, 217, 198, .50);
+border: none;
+box-shadow: none;
+border-radius: 5px; }
+.col-md-9 {
+background: none; } 
+ 
+/* TOPBAR, NAVBAR, & BREADCRUMB 
+.topbar is the bar that shows your currency, your inbox, etc.
+.badge is the little icon that displays how many messages you have to read,
+and how many days a lioness has left until heat in caves
+.navbar is the bar that says "Den", "Crossroads", etc.
+.navbar li a:hover affects when you hover over a section of your navbar  */
+ 
+.topbar {
+background: #E1D9C6 !important;
+color: #03345D !important;
+border: none !important;
+border-radius: 0px !important;  }
+
+.badge {
+background: #E1D9C6 !important;
+color: #03345D !important; }
+ 
+.navbar {
+background: #E1D9C6 !important;
+color: #03345D !important;
+border: none !important;
+border-radius: 0px !important; }
+
+.navbar li a:hover {
+background: #E1D9C6 !important;
+color: #03345D !important; }
+
+/* This is mobile collapable navbar color changes.
+toggle is the button that opens the navbar
+leave .navbar-toggle background set to #HEX to have it inherit the color of the navbar
+navbar-collapse is just there to hide the white line 
+*/
+
+.navbar-toggle {
+border: none !important;
+background: #HEX !important; }
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important; }
+
+ 
+/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+
+.breadcrumb {
+background: #03345D !important;
+color: #E1D9C6 !important;
+border: none !important;
+border-radius: 0px !important;} 
+.breadcrumb .active {
+color: #03345D }
+ 
+/* ALERTS 
+.alert is all alerts, only set this one if you want all alerts to be the same color
+.alert-success is the green one you see for hunting, patrolling, etc.
+.alert-danger is red alerts, like inbox
+.alert-warning is also some other red alerts, but I can't remember which ones. keep this
+and danger the same color for best results
+(quick notice maybe? more research)*/
+ 
+.alert {
+background: #7B1f1D !important;
+color: #BF1E07 !important;
+border: none !important;
+border-radius: 0px !important;
+text-align: center !important;  }
+.alert-warning {
+background: #7B1f1D !important;
+color: #BF1E07 !important;}
+.alert-danger {
+background: #7B1f1D !important;
+color: #BF1E07 !important;}
+.alert-success {
+background: #7B1f1D !important;
+color: #03345D !important;}
+ 
+
+/*COMMENT BOX 
+This is a complicated one. please read carefully
+div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
+.comment is the COMMENTS THEMSELVES
+If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
+.comment ONLY FILL IN div#commentBox
+
+.input.bad is the icon to delete comments. you will be the only one to see this
+.input.bad a is the color of the x inside of it
+*/
+
+div#commentBox {
+background: #03345D !important;
+border: none !important;
+border-radius: 0px !important;
+color: #886D39 !important;}
+	
+.comment {     
+background: HEX !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #HEX !important;
+text-align: center !important;}
+.text-muted { 
+color: #HEX !important; }
+
+input.bad {
+background: #7B1f1D !important;
+color: #E1D9C6 !important;}
+input.bad a {
+color: #E1D9C6 !important; }
+
+table#player.table hr {
+display: none !important; }
+table#player.table div.xlarge { 
+margin-top: 10px !important; }
+
+ 
+/* SIDE PANELS 
+
+These are the panels that contain the actual information
+on the right side of your page, so where your exp, impression, etc. bars
+are contained, where your event currency is displayed, etc. */
+ 
+.panel {
+background: #03345D !important;
+color: #886D39 !important;
+border: none !important;
+border-radius: 0px !important;
+box-shadow: none !important;  }
+   
+/*IMPRESSION / ALL PROGRESS Bars
+Unless you color the progress bars below, all progress bars will default
+to the colors you put here.
+Bars will also inherit the border-radius value from this one, so it's
+not needed to specify border-radius for all bars. */
+.progress-bar {
+background: #E1D9C6 !important; 
+border-radius: 0px !important; }
+
+/* ENERGY */ .progress-bar-warning { 
+background: #5A617D !important;
+color: #03345D !important;}
+/* HUNGER */ .progress-bar-danger { 
+background: #5A617D !important;
+color: #03345D !important;}
+/* EXP + ACHIEVEMENTS */ .progress-bar-success { 
+background: #5A617D !important;
+color: #03345D !important;}
+
+/* This is the text that reads Energy: X% */
+.progress div {
+color: #886D39 !important; }
+
+/* This is the background of the progress bars, aka the empty part. */
+.progress {
+background:  #e3dcca !important;
+color: #E7B999 !important;
+border-radius: 0px !important;  }
+ 
+/* CHAT 
+i had to change this due to issues.
+.s-chat-message controls backgrounds of chat, both even and odd, odd is the first
+.s-chat-message_mention controls when you get pinged.
+.s-chat-message__pinned is the pinned message
+s-chat-message_timestamp is the text that says how recently a message was posted
+*/
+ 
+.s-chat-message:nth-child(even) {
+    background: #03345D !important;
+    border: none !important; }
+.s-chat-message:nth-child(odd) {
+background-color: #032F54 !important; }
+.s-chat-message__pinned {
+    background: #E1D9C6 !important;
+    color: #886D39 !important;
+    border: none !important; }
+.s-chat-message_timestamp {
+    color: #03345D !important; }
+
+	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+		background-color: #03345D !important;
+		border-left: 6px solid #032F54 !important;
+		color: #886D39 !important;
+		border-top-right-radius: 5px !important;
+		border-bottom-right-radius: 5px !important;
+	}
+.s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
+color: #BF1E07 !important; }
+   
+div#chatMessageContainer {
+    border: none !important; }
+button#label_currentChannel {
+    background: #032F54 !important;
+    color: #886D39 !important;
+border: none !important;
+border-radius: 5px !important; }
+
+div#lblCharacterCounter {
+color: #HEX !important; }
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+    background: #032F54 !important;
+    color: #E1D9C6 !important;
+border: none !important;
+border-radius: 5px !important;
+box-shadow: none !important; }
+
+
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+		background: #E7B999;}
+html.nolayout {
+background: none !important; }
+
+/* Emote List
+Keep border-top on div.emoteList.active::before as none, otherwise you'll
+have a super weird gap between the emotelist and the little triangle*/
+
+div.emoteList.active {
+  background: #E7B999 !important;
+  border: 1px solid #03345D !important;
+  box-shadow: none !important;
+}
+div.emoteList.active::before {
+background: #E7B999 
+border-top: none !important;
+border: 1px solid #03345D !important; }
+
+
+/* FAPA, KING DYNASTY, ETC.
+The .xsmall makes it where FAPA boxes are the same length.
+div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
+view breeding requests, view user log, and view attack history buttons */
+ 
+.feature {
+background: #03345D !important;
+color: #886D39 !important;
+border: 3px double #032F54 !important;
+border-radius: 0px !important;  }
+
+div.left {
+background: #03345D !important;
+color: #886D39 !important;
+border: none !important;
+border-radius: 0px !important; }
+
+.xsmall {
+font-size: 14px !important; }
+ 
+/* LION INFO 
+Table - the background behind your table. You can make this a solid color by replacing
+rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
+ 
+.table {
+background: rgba(225, 217, 198, .50);
+border: none !important;
+border-collapse: separate;
+border-radius: 0px; }
+
+/* .top is where your king's name is displayed
+.bottom is where your number of mutations within your pride is displayed
+th is every other header on your den, like sparring table, reclaim left lions,
+edit details, etc. */
+
+.top, .bottom, th {
+background: #7B1f1D !important;
+color: #886D39 !important;
+border: none !important;
+border-radius: 0px !important; }
+
+/* table.left will be used by the sections on the left of the edit your details panel once open
+.inner-table .left is used by the table that displays the names of the sections of
+info about your den, like your territory, your king's stats, etc. 
+.inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
+ 
+.table .left {
+background: #E1D9C6 ;
+border-radius: 0px !important; }
+
+.inner-table .left {
+background: #888f9c !important;
+border-radius: 0px !important;  }
+
+.inner-table .right {
+background: #03345D !important;
+border-radius: 0px !important; 
+color: #886D39 !important; } 
+
+.right_odd {
+background: none !important; }
+
+/* LION AND USER AVATAR OPACITY */
+   
+div#lion_image {
+opacity: 1.0;
+border-radius: 50%;
+overflow: hidden; }   
+table#player img {
+opacity: 1.0;
+border-radius: 50%; }
+
+/* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
+otherwise it can make your navbar look weird.
+192x120 */
+   
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+display: none;}
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+content: url('IMG LINK'); }
+ 
+/* TEXT BOXES & BUTTONS -
+all text boxes and buttons will be whatever color you put in here
+you can separate them, just by copy and pasting names and the css code behind it
+for example, for input to be red while everything else is white, it would look like this
+input {background: red !important;}
+textarea, select, button.button, a.btn.btn-default.button {background: white !important;} */
+ 
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: #032F54 !important;
+border: none !important;
+border-radius: 0px !important;
+color: #886D39 !important;
+text-shadow: none !important; }
+ 
+/* CAVE NAMES - changes the color of of where cave names are displayed */
+ 
+.cave-grid,
+.mound-grid {
+background: #032F54 !important;
+color: #886D39 !important;
+border: none !important;
+border-radius: 0px !important; }
+
+/* CAVE & MOUND COVERS
+width: 240
+height: 120 (60 for half size - like the nesting banner)
+if you don't want these, delete this section of code.
+If you want big cave icons (like the ones here: https://images2.imgbox.com/26/21/3qjfGg8U_o.png), simply use a lioden
+bg or an image equal in size (640x500) 
+you can change the sizes on the nesting, unsorted, etc, to be the same as the other sizes, as well.
+beetle mounds are 130x80px 
+you can copy and paste for more caves or mounds than what's provided
+*/
+
+/* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
+
+div.cave-grid>img {
+content: url('IMG LINK')!important;
+width: 75px;
+height: 75px; }
+
+/* If you want each of your caves to have different pictures, use these, otherwise,
+delete, make sure to fill in the 'CAVEID' section */
+
+
+a[href$="559090"]>div.cave-grid>img {
+content: url('https://i.ibb.co/VYgTvZ41/oops-all-lions-1.png')!important; 
+width: 258px !important;
+height: auto !important; }
+a[href$="560925"]>div.cave-grid>img {
+content: url('https://i.ibb.co/3msDNWs4/mngwa-den-1.png')!important;
+width: 258px !important;
+height: auto !important; }
+
+
+/* This changes the image of each respective icon
+delete the width and height sections if you're using images that are 120 x 60*/
+div.cave-grid>img[src$="unsortedlionsbanner.png"] {
+content: url('https://i.ibb.co/RGGrgG1K/aberdeen-1.jpg')!important;
+width: 75px;
+height: 75px; }
+div.cave-grid>img[src$="nestingbanner.png"] {
+	content: url('https://i.ibb.co/WYFDC0x/medieval-lion.jpg')!important; }
+div.cave-grid>img[src$="prideoverviewbanner.png"] {
+content: url('https://i.ibb.co/yCWbmzV/lion-beast.jpg')!important;
+width: 75px;
+height: 75px; }
+
+/* This changes unsorted beetle icon */
+
+div.mound-grid>img[src$="beetleunsorted.png"] {
+content:url('https://i.ibb.co/kFwdd6S/unsorted-beetles-1.png') !important;
+background-size: cover;
+width: 100%;
+height: auto; } 
+/* this changes ALL beetle mounds to be the same image */
+div.mound-grid>img[src$="beetlemound.png"] {
+content:url('https://i.ibb.co/yBkrNBNL/aberdeen-bat-1.png') !important;
+background-size: cover;
+width: 100%;
+height: auto; } 
+
+/* Use this for specific mounds to be different images, just copy/paste */
+
+a[href$="mound.php?id=252522"] img {
+content:url('https://i.ibb.co/yBkrNBNL/aberdeen-bat-1.png') !important;
+background-size: cover;
+width: 100%;
+height: auto; }
+
+/* CAVE COMPATIBILITY
+featured-lion changes the colors behind your featured lion, literally the strip of text where 
+it says 'featured lion: NAME'
+the image src cave default changes the image behind your lion. it will not make them display decor.
+
+table#pride.table controls where your lions names are shown. we're only giving a color value
+here, but you can also edit the background by adding in a background value.
+the a, and a:visited values are for links. this will make your lions names be the same color as whatever
+color you set for the text
+table#pride.table .xsmall just puts the lion subtext back to its regular size, since we edited all
+.xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
+
+.featured-lion {
+background: #E1D9C6  !important;
+color: #BF1E07 !important;
+border: none !important;
+border-radius: 0px !important;
+padding: 0;
+margin: 0 auto;
+max-width: 640px;
+font-weight: bold;
+font-size: 14px; }
+
+img[src*="cave/default"] {
+content: url('https://i.ibb.co/WvksHCrn/Brumous-Cold-Morning.png') !important;}
+
+table#pride.table, table#pride.table a, table#pride.table a:visited {
+color: #HEX !important; }
+
+table#pride.table .xsmall
+{font-size: 12px !important;}
+	
+/ * NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
+and removes link underlines from edit your details */
+		
+.footer a:link, .footer a:visited, .footer a:active {
+border-bottom: none !important; }
+
+td.bottom a, th a {
+border-bottom: none !important; }
+
+/* BOXES
+do not give the box container a background.
+Box1, Box2, & Box3 can be repeated as many times as possible, just make sure you properly close them.
+box html should look like this
+<div class="boxcontainer"><div class="Box1">text</div></div>
+<div class="boxcontainer"><div class="Box3">text</div><div class="Box2">text</div></div> */
+
+.boxcontainer {
+background: none;
+height: 75px;
+padding: 0px;
+display: block;
+justify-content: center;
+transition: 1s }
+.boxcontainer:hover {
+height: 250px; }
+   
+.Box1 {
+float: left;
+background: #HEX !important;
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important;
+padding: 5px;
+float: left;
+height: 75px;
+width: 100%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box1:hover {
+overflow-y: auto;
+height: 250px; }
+   
+.Box2 {
+float: right;
+background: #HEX !important;
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important;
+padding: 5px;
+float: right;
+height: 75px;
+width: 30%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box2:hover {
+overflow-y: auto;
+height: 250px; }
+	
+.Box3 {
+float: right;
+background: #HEX !important;
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important;
+padding: 5px;
+float: right;
+height: 75px;
+width: 65%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box3:hover {
+overflow-y: auto;
+height: 250px; }
+	
+/* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
+AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
+DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
+
+/* World Of Warcraft, WoW Hand Armor - https://www.cursors-4u.com/cursor/world-of-warcraft-wow-hand-armor */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+	
+/* CREDIT - no touchy this part, the code will work just fine */
+ 
+.breadcrumb::after {
+content: "css template by katie (#106445) & jester (#187561)";
+color: #886D39 ;
+position: absolute;
+right: 15%;
+z-index: 100; }
+		
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%;
+        }
+    }
+
